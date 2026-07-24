@@ -1,4 +1,11 @@
-# React + TypeScript + Vite
+# OctoFit Tracker frontend
+
+The presentation tier runs on Vite port `5173` and calls the API on port `8000`.
+
+Copy `.env.example` to `.env.local` and define `VITE_CODESPACE_NAME` with the
+Codespaces name when the API is remote. The frontend then uses
+`https://$VITE_CODESPACE_NAME-8000.app.github.dev`. Leave the variable unset
+for local development; the API URL falls back to `http://localhost:8000`.
 
 This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
 
