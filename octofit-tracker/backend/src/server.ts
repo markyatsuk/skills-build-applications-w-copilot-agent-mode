@@ -8,6 +8,7 @@ import {
   workoutsRouter,
 } from './routes/api.js';
 
+// Initialize the Express app
 const app = express();
 const port = 8000;
 const codespaceName = process.env.CODESPACE_NAME;
