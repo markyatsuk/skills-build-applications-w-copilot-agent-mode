@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react';
 import { fetchResource } from '../api';
 
+// API endpoint: -8000.app.github.dev/api/workouts
 function Workouts() {
   const [workouts, setWorkouts] = useState([]);
   const [state, setState] = useState({ loading: true, error: '' });

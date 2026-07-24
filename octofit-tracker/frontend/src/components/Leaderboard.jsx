@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react';
 import { fetchResource } from '../api';
 
+// API endpoint: -8000.app.github.dev/api/leaderboard
 function Leaderboard() {
   const [leaders, setLeaders] = useState([]);
   const [state, setState] = useState({ loading: true, error: '' });
